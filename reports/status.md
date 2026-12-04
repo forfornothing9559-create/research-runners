@@ -3,7 +3,7 @@
 Written by `ethfilter/base_rates.py --write` on every scheduled run that commits
 data. Counts only: no returns, no verdicts.
 
-**As of 2026-12-04 13:54 UTC**
+**As of 2026-12-04 21:48 UTC**
 
 ## ethfilter (this repo, public)
 
@@ -11,9 +11,9 @@ data. Counts only: no returns, no verdicts.
 |---|---|
 | Run id | `2026-09-21-insentos-v3-robinhood` |
 | Chain | robinhood (chain id 4663) |
-| Last run event | 2026-12-04 13:53 UTC |
-| Run events recorded | 2088 |
-| Pools evaluated | 77759 |
+| Last run event | 2026-12-04 21:47 UTC |
+| Run events recorded | 2089 |
+| Pools evaluated | 77799 |
 | Tradeable | 9091 (pass 1456, reject 7635) |
 | Untradeable | 61485 |
 | Mature and scored | 9085 (pass 1454, reject 7631) |
