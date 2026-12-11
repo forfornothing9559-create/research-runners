@@ -1,6 +1,6 @@
 # ethfilter base rates: how often a new Robinhood token became sellable at a multiple
 
-Generated 2026-12-11 01:05 UTC by `ethfilter/base_rates.py`. Run id `2026-09-21-insentos-v3-robinhood`, chain robinhood (4663).
+Generated 2026-12-11 16:24 UTC by `ethfilter/base_rates.py`. Run id `2026-09-21-insentos-v3-robinhood`, chain robinhood (4663).
 Pre-registered as a descriptive Q2 output. **Descriptive only: no verdict is issued here.**
 Q1's verdict is a permutation test on 24h net return and is not this table.
 
@@ -13,8 +13,8 @@ the pool recorded no trades in 168 hours. Only `no_file` is genuinely unknown.
 
 | Arm | Mature | Traded (usable path) | Never traded (empty) | Unknown (no file) | Denominator |
 |---|---|---|---|---|---|
-| pass | 1454 | 1163 (80.0%) | 291 (20.0%) | 0 (0.0%) | **1454** |
-| reject | 7634 | 4573 (59.9%) | 3061 (40.1%) | 0 (0.0%) | **7634** |
+| pass | 1456 | 1165 (80.0%) | 291 (20.0%) | 0 (0.0%) | **1456** |
+| reject | 7635 | 4574 (59.9%) | 3061 (40.1%) | 0 (0.0%) | **7635** |
 
 **This is the survivorship check, and it does not come out neutral.** The empty-candle
 tokens are overwhelmingly reject-arm (291 pass vs 3061 reject). An earlier version of this
@@ -22,7 +22,7 @@ script excluded them, which inflated the reject arm far more than the pass arm: 
 overstated both arms' levels while *understating* the separation between them. Counting
 them is what the numbers below do.
 
-Not scored: 3 tradeable tokens whose 168-hour window is still open (2 pass, 1 reject).
+Not scored: 0 tradeable tokens whose 168-hour window is still open (0 pass, 0 reject).
 
 ## The table
 
@@ -37,9 +37,9 @@ and 2% entry slippage. The locked flat 4% exit slippage is replaced, because
 
 | Rung | pass printed | pass net $100 | pass net $1k | reject printed | reject net $100 | reject net $1k |
 |---|---|---|---|---|---|---|
-| 1.5x | 655 (45.0%) | 630 (43.3%) | 574 (39.5%) | 469 (6.1%) | 401 (5.3%) | 199 (2.6%) |
-| 2x | 473 (32.5%) | 440 (30.3%) | 400 (27.5%) | 292 (3.8%) | 247 (3.2%) | 96 (1.3%) |
-| 3x | 306 (21.0%) | 282 (19.4%) | 239 (16.4%) | 144 (1.9%) | 118 (1.5%) | 32 (0.4%) |
+| 1.5x | 656 (45.1%) | 631 (43.3%) | 575 (39.5%) | 470 (6.2%) | 402 (5.3%) | 199 (2.6%) |
+| 2x | 474 (32.6%) | 441 (30.3%) | 401 (27.5%) | 293 (3.8%) | 248 (3.2%) | 96 (1.3%) |
+| 3x | 307 (21.1%) | 283 (19.4%) | 240 (16.5%) | 145 (1.9%) | 119 (1.6%) | 32 (0.4%) |
 | 5x | 138 (9.5%) | 126 (8.7%) | 99 (6.8%) | 67 (0.9%) | 50 (0.7%) | 10 (0.1%) |
 | 10x | 42 (2.9%) | 36 (2.5%) | 20 (1.4%) | 25 (0.3%) | 16 (0.2%) | 3 (0.0%) |
 | 25x | 6 (0.4%) | 4 (0.3%) | 1 (0.1%) | 9 (0.1%) | 5 (0.1%) | 1 (0.0%) |
@@ -64,7 +64,7 @@ All three push the net columns **optimistic**, so they remain upper bounds.
 
 ## Fill-rule diagnostics
 
-The pre-registered fill rule's own conditions, measured: of 199540 in-window candles, 0 had
+The pre-registered fill rule's own conditions, measured: of 199847 in-window candles, 0 had
 no volume and 506 sat below the death threshold. GeckoTerminal only returns candles that
 traded, so "the candle traded" filters nothing, and liquidity is read at 4 points, so a
 pool dying between them can still have a rung counted -- a limitation
