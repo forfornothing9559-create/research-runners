@@ -1,6 +1,6 @@
 # ethfilter base rates: how often a new Robinhood token became sellable at a multiple
 
-Generated 2026-12-28 03:11 UTC by `ethfilter/base_rates.py`. Run id `2026-09-21-insentos-v3-robinhood`, chain robinhood (4663).
+Generated 2026-12-28 11:26 UTC by `ethfilter/base_rates.py`. Run id `2026-09-21-insentos-v3-robinhood`, chain robinhood (4663).
 Pre-registered as a descriptive Q2 output. **Descriptive only: no verdict is issued here.**
 Q1's verdict is a permutation test on 24h net return and is not this table.
 
@@ -75,7 +75,7 @@ pool dying between them can still have a rung counted -- a limitation
 | Reason | Count |
 |---|---|
 | `vol_h1<100` | 29676 |
-| `liq<2000` | 28803 |
+| `liq<2000` | 28805 |
 | `sellers<3` | 2789 |
 | `liquidity_spoofed` | 337 |
 
