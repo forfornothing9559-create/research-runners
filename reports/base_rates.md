@@ -1,6 +1,6 @@
 # ethfilter base rates: how often a new Robinhood token became sellable at a multiple
 
-Generated 2027-01-01 03:48 UTC by `ethfilter/base_rates.py`. Run id `2026-09-21-insentos-v3-robinhood`, chain robinhood (4663).
+Generated 2027-01-01 12:09 UTC by `ethfilter/base_rates.py`. Run id `2026-09-21-insentos-v3-robinhood`, chain robinhood (4663).
 Pre-registered as a descriptive Q2 output. **Descriptive only: no verdict is issued here.**
 Q1's verdict is a permutation test on 24h net return and is not this table.
 
@@ -14,7 +14,7 @@ the pool recorded no trades in 168 hours. Only `no_file` is genuinely unknown.
 | Arm | Mature | Traded (usable path) | Never traded (empty) | Unknown (no file) | Denominator |
 |---|---|---|---|---|---|
 | pass | 1460 | 1169 (80.1%) | 291 (19.9%) | 0 (0.0%) | **1460** |
-| reject | 7639 | 4577 (59.9%) | 3062 (40.1%) | 0 (0.0%) | **7639** |
+| reject | 7640 | 4578 (59.9%) | 3062 (40.1%) | 0 (0.0%) | **7640** |
 
 **This is the survivorship check, and it does not come out neutral.** The empty-candle
 tokens are overwhelmingly reject-arm (291 pass vs 3062 reject). An earlier version of this
@@ -22,7 +22,7 @@ script excluded them, which inflated the reject arm far more than the pass arm: 
 overstated both arms' levels while *understating* the separation between them. Counting
 them is what the numbers below do.
 
-Not scored: 16 tradeable tokens whose 168-hour window is still open (4 pass, 12 reject).
+Not scored: 17 tradeable tokens whose 168-hour window is still open (5 pass, 12 reject).
 
 ## The table
 
@@ -64,7 +64,7 @@ All three push the net columns **optimistic**, so they remain upper bounds.
 
 ## Fill-rule diagnostics
 
-The pre-registered fill rule's own conditions, measured: of 199985 in-window candles, 0 had
+The pre-registered fill rule's own conditions, measured: of 200017 in-window candles, 0 had
 no volume and 506 sat below the death threshold. GeckoTerminal only returns candles that
 traded, so "the candle traded" filters nothing, and liquidity is read at 4 points, so a
 pool dying between them can still have a rung counted -- a limitation
@@ -74,8 +74,8 @@ pool dying between them can still have a rung counted -- a limitation
 
 | Reason | Count |
 |---|---|
-| `vol_h1<100` | 29697 |
-| `liq<2000` | 28849 |
-| `sellers<3` | 2792 |
+| `vol_h1<100` | 29700 |
+| `liq<2000` | 28854 |
+| `sellers<3` | 2793 |
 | `liquidity_spoofed` | 337 |
 
